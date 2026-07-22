@@ -1,0 +1,23 @@
+{
+  "React Functional Component":{
+    "prefix":"rfc",
+    "body":[
+      "import type { ReactNode } from \"react\"",
+      "import styles from \"./style.module.css\"",
+      "",
+      "interface Props {",
+      "  children?: ReactNode",
+      "}",
+      "",
+      "export default function ${1:ComponentName}(${2:Props}: Props) {",
+      "  return (",
+      "    <div className={styles.container}>",
+      "      $0",
+      "    </div>",
+      "  )",
+      "}"
+    ],
+    "description": "Создает скелет React компонента с TS типами и стилями"
+  }
+}
+

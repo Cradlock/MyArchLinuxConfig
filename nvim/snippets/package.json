@@ -1,0 +1,18 @@
+{
+  "name": "custom-snippet",
+  "contributes":{
+    "snippets":[
+      {
+        "language": "typescriptreact",
+        "path": "./typescriptreact.json"
+      },
+      {
+        "language": "cpp",
+        "path": "./cpp.json"
+      }
+    ]
+  }
+}
+
+
+

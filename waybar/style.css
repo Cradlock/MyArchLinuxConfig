@@ -1,0 +1,48 @@
+
+* {
+    font-family: JetBrainsMono Nerd Font;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+window#waybar {
+    background-color: rgba(26, 26, 26, 0.85); /* Slightly transparent */
+    color: #cdd6f4;
+    border-radius: 10px;
+    margin: 5px 10px; /* Floating bar look */
+}
+
+#workspaces button {
+    padding: 0 8px;
+    color: #45475a;
+    background: transparent;
+}
+
+#workspaces button.active {
+    color: #cba6f7;
+}
+
+#workspaces button.focused {
+    color: #a6e3a1;
+}
+
+#workspaces button.urgent {
+    color: #f38ba8;
+}
+
+#clock, #battery, #cpu, #memory, #network, #pulseaudio, #tray {
+    padding: 0 10px;
+    color: #cdd6f4;
+}
+
+#battery.charging, #battery.plugged {
+    color: #a6e3a1;
+}
+
+#battery.critical:not(.charging) {
+    color: #f38ba8;
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: steps(2);
+    animation-iteration-count: infinite;
+}

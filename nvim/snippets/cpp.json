@@ -1,0 +1,17 @@
+{
+  "Include file":{
+    "prefix":"clsh",
+    "body":[
+      "#pragma once",
+      " ",
+      " ",
+      " ",
+      "class ${1:ClassName}{",
+      " $0",
+      "};"
+    ],
+    "description":"Создает скелет стандартного .h файла"
+  } 
+
+
+}

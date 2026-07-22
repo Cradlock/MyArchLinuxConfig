@@ -1,0 +1,5 @@
+
+[[manager.prepend_keymap]]
+on   = [ "M" ]
+run  = "plugin gvfs"
+desc = "Open GVfs mount manager"

@@ -1,0 +1,38 @@
+[mgr]
+ratio = [1,4,3]
+linemode = "size_and_mtime"
+show_hidden = true
+
+[preview]
+wrap = "yes"
+image_blending = "normal"
+ueberzug_scale = 1
+ueberzug_x = 0
+ueberzug_y = 0
+preview_method = "ueberzugpp"
+
+
+[opener]
+# Define a custom text editor rule (e.g., Neovim)
+edit = [
+    { run = 'nvim "$@"', block = true, for = "unix" },
+    
+]
+play = [
+    { run = 'mpv "$@"', orphan = true, desc = "Play with MPV" }
+]
+
+[open]
+rules = [
+    # Match text files and use your chosen opener
+    { mime = "text/*", use = "edit" },
+    { url = "*.json", use = "edit" },
+    { url = "*.toml", use = "edit" },
+    { url = "*.qml", use = "edit" },
+    { mime = "video/*", use = "play" },
+    { mime = "audio/*", use = "play" }        
+]
+
+
+
+
