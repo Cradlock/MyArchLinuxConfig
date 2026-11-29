@@ -1,0 +1,23 @@
+#clock {
+    background-color: @surface;
+    color: @primary;
+
+    border: 1px solid alpha(@secondary, 0.12);
+    border-radius: 16px;
+
+    min-width: 80px;
+
+    padding: 4px 18px;
+    margin: 3px 0;
+
+    transition:
+        background-color 250ms ease-in-out,
+        color 20ms ease-in-out,
+        border-color 250ms ease-in-out;
+}
+
+#clock:hover {
+    background-color: @primary;
+    color: @on_primary;
+    border-color: @primary;
+}

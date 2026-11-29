@@ -1,0 +1,20 @@
+#tray {
+    background-color: @surface;
+
+    border-radius: 16px;
+
+    padding: 4px 12px;
+}
+
+#tray > .passive {
+    opacity: 0.5;
+}
+
+#tray > .active {
+    opacity: 1;
+}
+
+#tray > .needs-attention {
+    background-color: @error;
+    border-radius: 8px;
+}

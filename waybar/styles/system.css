@@ -1,0 +1,39 @@
+#pulseaudio,
+#backlight,
+#network {
+    color: @on_surface;
+
+    padding: 4px 14px;
+    border-radius: 16px;
+
+    transition:
+        background-color 250ms ease,
+        color 250ms ease;
+}
+
+/* Hover */
+
+#pulseaudio:hover,
+#backlight:hover,
+#network:hover {
+    background-color: mix(@surface, @primary, 0.18);
+    color: @primary;
+}
+
+/* Audio */
+
+#pulseaudio.muted {
+    color: @secondary;
+}
+
+/* Network */
+
+#network.wifi,
+#network.ethernet {
+    color: @primary;
+}
+
+#network.disconnected,
+#network.disabled {
+    color: @error;
+}

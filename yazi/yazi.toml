@@ -13,26 +13,32 @@ preview_method = "ueberzugpp"
 
 
 [opener]
-# Define a custom text editor rule (e.g., Neovim)
-edit = [
-    { run = 'nvim "$@"', block = true, for = "unix" },
-    
-]
 play = [
-    { run = 'mpv "$@"', orphan = true, desc = "Play with MPV" }
+	{ run = "mpv %s", orphan = true, for = "unix" },
+]
+play_sound = [
+  { run = "mpv --vo=caca %s", block= true, for= "unix" }
+]
+edit = [
+	{ run = "nvim %s", block = true, for = "unix" },
+]
+read = [
+  { run = "bookokrat %s",block=true, for="unix" }
+]
+paint = [
+  { run = "drawing %s",orphan=true,for="unix" }
+]
+open = [
+	{ run = "xdg-open %s1", desc = "Open" },
 ]
 
 [open]
-rules = [
-    # Match text files and use your chosen opener
-    { mime = "text/*", use = "edit" },
-    { url = "*.json", use = "edit" },
-    { url = "*.toml", use = "edit" },
-    { url = "*.qml", use = "edit" },
-    { mime = "video/*", use = "play" },
-    { mime = "audio/*", use = "play" }        
+prepend_rules = [
+ { url = "*.pdf", use="read"},
+ { url = "*.png", use="paint" },
+ { url = "*.webp", use="paint" },
+ { url = "*.jpeg", use="paint" },
+ { url = "*.mp3", use="play_sound" },
 ]
-
-
 
 

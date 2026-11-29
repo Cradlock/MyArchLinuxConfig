@@ -10,9 +10,12 @@ return {
       [':'] = wilder.popupmenu_renderer(
         wilder.popupmenu_border_theme({
           highlighter = wilder.basic_highlighter(),
-          left = { ' ', wilder.popupmenu_devicons() },
-          right = { ' ', wilder.popupmenu_scrollbar() },
+          left = { ' '},
+          right = { ' '},
           border = 'rounded', -- Закругленная рамка меню
+        }),
+        wilder.popupmenu_border_theme({
+          use_devicons = 0
         })
       ),
     }))

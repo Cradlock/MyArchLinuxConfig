@@ -1,0 +1,56 @@
+* {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 13px;
+    font-weight: 500;
+
+    min-height: 0;
+
+    border: none;
+    border-radius: 0;
+
+    box-shadow: none;
+    text-shadow: none;
+}
+
+/* Transparent panels */
+
+window#waybar {
+    background: transparent;
+    color: @on_surface;
+}
+
+/* Floating modules */
+
+#language,
+#pulseaudio,
+#backlight,
+#network,
+#clock,
+#tray,
+#workspaces {
+    background-color: @surface;
+
+    border: 1px solid alpha(@secondary, 0.12);
+    border-radius: 16px;
+
+    margin: 3px 0;
+    padding: 4px 14px;
+
+    transition:
+        background-color 250ms ease,
+        color 250ms ease,
+        border-color 250ms ease;
+}
+
+/* Tooltips */
+tooltip {
+    background-color: @surface;
+
+    border: 1px solid alpha(@primary, 0.25);
+    border-radius: 18px;
+}
+
+tooltip label {
+    color: @on_surface;
+    padding: 14px 22px;
+}

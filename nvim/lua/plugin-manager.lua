@@ -19,6 +19,9 @@ require("lazy").setup({
         { import = "plugins.lsp" }
     },
 
-    checker = { enabled = true }
+    checker = { enabled = true },
+    build = {
+      timeout = 5000000
+    }
 
 })

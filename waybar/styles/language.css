@@ -1,0 +1,38 @@
+#language {
+    min-width: 88px;
+
+    padding: 4px 12px;
+    border-radius: 20px;
+
+    background-color: @surface;
+    color: @secondary;
+
+    transition:
+        background-color 300ms ease-in-out,
+        color 300ms ease-in-out,
+        border-color 300ms ease-in-out;
+}
+
+/* English layout */
+
+#language.us {
+    background-color: @primary;
+    color: @on_primary;
+
+    border-color: @primary;
+}
+
+/* Russian layout */
+
+#language.ru {
+    background-color: @on_primary;
+    color: @primary;
+
+    border-color: @primary;
+}
+
+/* Hover */
+
+#language:hover {
+    border-color: @secondary;
+}

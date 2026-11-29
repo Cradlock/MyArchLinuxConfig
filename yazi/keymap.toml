@@ -1,5 +1,14 @@
 
-[[manager.prepend_keymap]]
+[[mgr.prepend_keymap]]
 on   = [ "M" ]
 run  = "plugin gvfs"
 desc = "Open GVfs mount manager"
+
+[[mgr.prepend_keymap]]
+on = [ "c", "a" ]
+run = "plugin compress"
+desc = "Create archive" 
+[[manager.prepend_keymap]]
+on  = [ "y", "i" ]
+run = 'shell "wl-copy -t image/png < %s"'
+desc = "Copy image to clipboard"

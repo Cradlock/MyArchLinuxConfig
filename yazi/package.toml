@@ -3,5 +3,10 @@ use = "boydaihungst/gvfs"
 rev = "c5a0bb9"
 hash = "480fde69fef0bcaeb2c21a726f94412c"
 
+[[plugin.deps]]
+use = "KKV9/compress"
+rev = "80e5268"
+hash = "868db729374b97871bc30b96d0e9061f"
+
 [flavor]
 deps = []

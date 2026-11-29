@@ -1,0 +1,13 @@
+{
+    "clock": {
+        "interval": 1,
+        "locale": "C",
+        "justify": "center",
+
+        "format": "<span size='14pt' weight='bold'>{:%H:%M}</span>",
+
+        "tooltip": true,
+
+        "tooltip-format": "<span size='10pt' alpha='65%'>{0:%Y}</span>\n<span size='24pt' weight='bold'>{0:%H:%M:%S}</span>\n\n<span size='12pt'>{0:%A}</span>\n<span size='10pt'>{0:%B %d}</span>"
+    }
+}
